@@ -1,5 +1,6 @@
 # Server Report
 
+## Author: Adesanya Habib Olaniyi
 
 A Python script that reads a server inventory from servers.json and prints a short health and tagging report.
 
